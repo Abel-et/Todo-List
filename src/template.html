@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Todo-list</title>
+  </head>
+  <body>
+    <div class="container">
+      <!-- head section  -->
+      <div class="head">
+        <div class="title">
+          <h1>Todo List</h1>
+        </div>
+        <div class="taskInfoButtons" id="taskInfo">
+          <button id="history">History</button>
+          <button id="newTask">New Task</button>
+          <button id="newProject">Create Project</button>
+          <button id="newPlan">Plan</button>
+        </div>
+      </div>
+      <div class="showCase">
+        <div class="showImage">cases How to use the todo list</div>
+        <div class="showDescription">cases How to use the todo list</div>
+      </div>
+      <dialog class="taskCreator" id="dialog">
+        <h2 class="dialogTitle">New Task</h2>
+        <form method="dialog" id="dataForm">
+          <label for="title"
+            >Title<input type="text" id='title' name="title" required
+          /></label>
+          <label for="description"
+            >Note
+            <textarea name="description" id="description" row="5"></textarea>
+          </label>
+          <label for="Date"
+            >Starting Data:
+            <input type="date" id="starting" name="startingData" required />
+          </label>
+
+          <label for="Date"
+            >DeadLine:
+            <input type="date" id="ending" name="deadLine" required />
+          </label>
+
+          <fieldset>
+            <legend>Priority</legend>
+            <label
+              ><input type="radio" name="priority" value="Low" checked />
+              Low
+            </label>
+            <label
+              ><input type="radio" name="priority" value="Medium" />
+              Medium</label
+            >
+            <label
+              ><input type="radio" name="priority" value="High" /> High</label
+            >
+          </fieldset>
+
+          <menu>
+            <button type="button" id="closeBtn" value="cancel">Cancel</button>
+            <button type="submit">Save</button>
+          </menu>
+        </form>
+      </dialog>
+
+      <div class="taskHistory" id="tasks">
+        here task where stored in localstorage and displayed to user
+      </div>
+      <!--  view projects section -->
+      <div class="viewproject">
+        <h1>Put here sample projects</h1>
+      </div>
+
+      <!-- footer section -->
+      <footer>
+        <h1>footer</h1>
+      </footer>
+    </div>
+  </body>
+</html>
