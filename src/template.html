@@ -14,32 +14,29 @@
           <h1>Todo List</h1>
         </div>
         <div class="taskInfoButtons" id="taskInfo">
-          <button id="history">History</button>
+          <button id="history">My Tasks</button>
           <button id="newTask">New Task</button>
-          <button id="newProject">Create Project</button>
           <button id="newPlan">Plan</button>
         </div>
       </div>
-      <div class="showCase">
-        <div class="showImage">cases How to use the todo list</div>
-        <div class="showDescription">cases How to use the todo list</div>
+      <div class="showCase" id="showCase">
       </div>
       <dialog class="taskCreator" id="dialog">
         <h2 class="dialogTitle">New Task</h2>
         <form method="dialog" id="dataForm">
-          <label for="title"
-            >Title<input type="text" id='title' name="title" required
+          <label
+            >Title<input type="text" id="title" name="title" required
           /></label>
-          <label for="description"
+          <label
             >Note
             <textarea name="description" id="description" row="5"></textarea>
           </label>
-          <label for="Date"
+          <label
             >Starting Data:
             <input type="date" id="starting" name="startingData" required />
           </label>
 
-          <label for="Date"
+          <label
             >DeadLine:
             <input type="date" id="ending" name="deadLine" required />
           </label>
@@ -73,10 +70,12 @@
       <div class="viewproject">
         <h1>Put here sample projects</h1>
       </div>
-
+      <!-- showing and storing all tasks in this section My task -->
+      <div id="taskContainer"></div>
       <!-- footer section -->
       <footer>
         <h1>footer</h1>
+      
       </footer>
     </div>
   </body>
