@@ -5,11 +5,6 @@ import './taskContainer.css'
 
 // export const allTasks = [];
 
-document.addEventListener("DOMContentLoaded", () => {
-  const tasks = getTasks();
-  renderTasks(tasks);
-});
-
 let editingTaskId = null;
 const taskDialog = document.getElementById("dialog");
 const newTaskBtn = document.getElementById("newTask");
@@ -17,6 +12,9 @@ const closeBtn = document.getElementById("closeBtn");
 const form = document.getElementById("dataForm");
 
 newTaskBtn.addEventListener("click", () => {
+  if (!document.body.contains(taskDialog)) {
+  document.body.appendChild(taskDialog);
+}
   taskDialog.showModal();
 });
 

@@ -11,72 +11,77 @@
       <!-- head section  -->
       <div class="head">
         <div class="title">
-          <h1>Todo List</h1>
+          <h1 id="tittle1">Todo List</h1>
         </div>
         <div class="taskInfoButtons" id="taskInfo">
-          <button id="history">My Tasks</button>
+          <button id="history">My Plans</button>
           <button id="newTask">New Task</button>
           <button id="newPlan">Plan</button>
         </div>
       </div>
-      <div class="showCase" id="showCase">
+
+      <div id="dynamicPage">
+        <!-- <div class="showCase" id="showCase"></div> -->
       </div>
-      <dialog class="taskCreator" id="dialog">
-        <h2 class="dialogTitle">New Task</h2>
-        <form method="dialog" id="dataForm">
-          <label
-            >Title<input type="text" id="title" name="title" required
-          /></label>
-          <label
-            >Note
-            <textarea name="description" id="description" row="5"></textarea>
-          </label>
-          <label
-            >Starting Data:
-            <input type="date" id="starting" name="startingData" required />
-          </label>
+      <div id="page">
+        <div id="inside">
+          <dialog class="taskCreator" id="dialog">
+            <h2 class="dialogTitle">New Task</h2>
+            <form method="dialog" id="dataForm">
+              <label
+                >Title<input type="text" id="title" name="title" required
+              /></label>
+              <label
+                >Note
+                <textarea
+                  name="description"
+                  id="description"
+                  row="5"></textarea>
+              </label>
+              <label
+                >Starting Data:
+                <input type="date" id="starting" name="startingData" required />
+              </label>
 
-          <label
-            >DeadLine:
-            <input type="date" id="ending" name="deadLine" required />
-          </label>
+              <label
+                >DeadLine:
+                <input type="date" id="ending" name="deadLine" required />
+              </label>
 
-          <fieldset>
-            <legend>Priority</legend>
-            <label
-              ><input type="radio" name="priority" value="Low" checked />
-              Low
-            </label>
-            <label
-              ><input type="radio" name="priority" value="Medium" />
-              Medium</label
-            >
-            <label
-              ><input type="radio" name="priority" value="High" /> High</label
-            >
-          </fieldset>
+              <fieldset>
+                <legend>Priority</legend>
+                <label
+                  ><input type="radio" name="priority" value="Low" checked />
+                  Low
+                </label>
+                <label
+                  ><input type="radio" name="priority" value="Medium" />
+                  Medium</label
+                >
+                <label
+                  ><input type="radio" name="priority" value="High" />
+                  High</label
+                >
+              </fieldset>
 
-          <menu>
-            <button type="button" id="closeBtn" value="cancel">Cancel</button>
-            <button type="submit">Save</button>
-          </menu>
-        </form>
-      </dialog>
+              <menu>
+                <button type="button" id="closeBtn" value="cancel">
+                  Cancel
+                </button>
+                <button type="submit">Save</button>
+              </menu>
+            </form>
+          </dialog>
 
-      <div class="taskHistory" id="tasks">
-        here task where stored in localstorage and displayed to user
+          <div class="taskHistory" id="tasks"></div>
+          <!--  view projects section -->
+          <div class="viewproject">
+            <h1>Put here sample projects</h1>
+          </div>
+          <!-- showing and storing all tasks in this section My task -->
+          <div id="taskContainer"></div>
+        </div>
       </div>
-      <!--  view projects section -->
-      <div class="viewproject">
-        <h1>Put here sample projects</h1>
-      </div>
-      <!-- showing and storing all tasks in this section My task -->
-      <div id="taskContainer"></div>
-      <!-- footer section -->
-      <footer>
-        <h1>footer</h1>
-      
-      </footer>
     </div>
   </body>
 </html>

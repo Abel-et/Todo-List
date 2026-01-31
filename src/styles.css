@@ -18,6 +18,9 @@ body {
   align-items: center;
   justify-content: center;
 }
+button {
+  cursor: pointer;
+}
 .head {
   /* background-color: gray; */
   height: 100px;
@@ -95,7 +98,7 @@ dialog {
 #dataForm input[type="text"],
 #dataForm input[type="date"],
 #dataForm textarea {
-  width: 100%;           /* THIS is the key */
+  width: 100%; /* THIS is the key */
   padding: 10px 12px;
   border: 1px solid #ccc;
   border-radius: 8px;
@@ -108,13 +111,13 @@ dialog {
   min-height: 120px;
 }
 
-
 #dataForm label:has(input[type="checkbox"]) {
   flex-direction: row;
   align-items: center;
   gap: 10px;
   cursor: pointer;
-}#dataForm fieldset {
+}
+#dataForm fieldset {
   border: 1px solid #ddd;
   border-radius: 8px;
   padding: 12px 14px;
@@ -160,8 +163,33 @@ menu button[type="submit"] {
   color: white;
 }
 
+#tittle1 {
+  /* Shiny Gold Metallic Gradient */
+  background: linear-gradient(
+    to right,
+    #eea106 20%,
+    #b1a40d 40%,
+    #f3a807 50%,
+    #fce80a 60%,
+    #fda307 80%
+  );
+  background-size: 200% auto;
+  cursor: pointer;
 
+  /* Clip background to text */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 
-footer{
-  
+  /* Styling */
+  font-family: "Georgia", serif; /* Serif adds a luxury feel */
+  font-size: 2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
 }
