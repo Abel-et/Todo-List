@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="./styles.css" />
     <title>Todo-list</title>
   </head>
+
   <body>
     <div class="container">
       <!-- head section  -->
@@ -14,7 +15,8 @@
           <h1 id="tittle1">Todo List</h1>
         </div>
         <div class="taskInfoButtons" id="taskInfo">
-          <button id="history">My Plans</button>
+          <button id="home">Home</button>
+          <button id="history"> <a href="#planTask">My Plans</a></button>
           <button id="newTask">New Task</button>
           <button id="newPlan">Plan</button>
         </div>
@@ -23,6 +25,7 @@
       <div id="dynamicPage">
         <!-- <div class="showCase" id="showCase"></div> -->
       </div>
+
       <div id="page">
         <div id="inside">
           <dialog class="taskCreator" id="dialog">
@@ -72,14 +75,88 @@
               </menu>
             </form>
           </dialog>
+          <!-- plan -->
+          <div class="taskHistory" id="tasks">
+            <h1>Sample-Plans</h1>
 
-          <div class="taskHistory" id="tasks"></div>
-          <!--  view projects section -->
-          <div class="viewproject">
-            <h1>Put here sample projects</h1>
+            <div class="planingCard">
+              <!-- Header -->
+              <div class="planHeader1">
+                <div class="leftHeader">
+                  <span class="whatPlan">What I want to do</span>
+                </div>
+
+                <div class="rightHeader">
+                  <span class="planDeadline">2026-02-01</span>
+                  <input type="checkbox" name="complete" />
+                </div>
+              </div>
+
+              <!-- Middle -->
+              <div class="midCard">
+                <div id="goal">
+                  <span>Because: My reason goes here</span>
+                  <p>Location: Addis Ababa</p>
+                </div>
+              </div>
+
+              <!-- Body -->
+              <div class="cardBody">
+                <span>How :</span>
+                Learn daily, build projects, review progress
+              </div>
+
+              <!-- Buttons -->
+              <div class="planButtons">
+                <button class="editPlan">Edit</button>
+                <button class="deletePlan">Delete</button>
+              </div>
+            </div>
           </div>
-          <!-- showing and storing all tasks in this section My task -->
-          <div id="taskContainer"></div>
+
+          <!-- task Part -->
+          <div class="taskContainer">
+            <h1>sample Task</h1>
+            <div class="task-card1">
+              <!-- Header -->
+              <div class="task-header">
+                <div>
+                  <span class="priority-dot priority-high"></span>
+                  <span>Task Title</span>
+                </div>
+
+                <div>
+                  2026-02-10
+                  <button>⬇</button>
+                </div>
+              </div>
+
+              <!-- Description / Subtasks -->
+              <p class="subtasks">
+                Task description goes here
+                <span> since started : 2026-01-01</span>
+              </p>
+
+              <!-- Actions -->
+              <div class="task-actions">
+                <button>Edit</button>
+                <button>Delete</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- My plan and  Task Place -->
+          <div class="Storage" id="planTask">
+            <div class="taskDiv">
+              <h1>My Tasks</h1>
+              <div id="taskContainer"></div>
+            </div>
+
+            <div class="planDiv" id="planDiv">
+              <h1>My Plans</h1>
+              <div id="planHistory"></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>

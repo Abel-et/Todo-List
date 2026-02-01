@@ -1,6 +1,7 @@
 import "./editplan.css"
-import { getPlan, setPlan } from "./planing"; // your storage functions
+import { getPlan, setPlan } from "./planing";
 
+import {createPlanningCard} from "./planContainer"
 const dynamicPage = document.getElementById('dynamicPage');
 
 export function creatingForm(plan) {
@@ -106,24 +107,21 @@ export function creatingForm(plan) {
     e.preventDefault();
 
     const plans = getPlan(); // get all plans from storage
-
-    if (plan) {
-      // Edit existing plan
-      const index = plans.findIndex(p => p.id === plan.id);
-      if (index !== -1) {
-        plans[index].what = whatInput.value;
-        plans[index].why = whyInput.value;
-        plans[index].start = startInput.value;
-        plans[index].end = endInput.value;
-        plans[index].where = whereInput.value;
-        plans[index].how = howTextarea.value;
-      }
-    } 
+    
+    
+        plan.what = whatInput.value;
+        plan.why = whyInput.value;
+        plan.start = startInput.value;
+        plan.end = endInput.value;
+        plan.where = whereInput.value;
+        plan.how = howTextarea.value;
 
     setPlan(plans); // save back to storage
+    createPlanningCard(plans)
     
-    form.reset();
-    dynamicPage.innerHTML = ""; // clear form after submit
+    form.remove();
+    header.textContent = "Successfully Edited"
+    
   });
 
   container.appendChild(form);

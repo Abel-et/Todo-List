@@ -1,8 +1,10 @@
 import "./planning.css"
-import {getPlan,setPlan } from "./planing";
+import {getPlan,setPlan ,planing} from "./planing";
 import { createPlanningCard } from "./planContainer";
+import { homePage } from "./home";
 
 let editPlan = null
+const planTask =document.getElementById("planTask")
 
 export function createPlanPage() {
   // 1️⃣ Parent container
@@ -95,11 +97,13 @@ export function createPlanPage() {
      createPlanningCard(plans)
 
 
-    console.log("Plan Created:", plan);
-    alert("Plan Created Successfully !");
-
     // Optional: clear form
-    form.reset();
+    form.remove();
+    header.textContent = " Successfully Create"
+    planTask.scrollIntoView({ 
+      behavior: 'smooth', // Makes it glide smoothly
+      block: 'start'      // Aligns the top of the div to the top of the screen
+    });
   });
 
   // Append form to container

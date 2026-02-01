@@ -2,9 +2,10 @@ import { getPlan,setPlan } from "./planing";
 import { creatingForm } from "./editplan";
 import { createPlanPage } from "./createPlan";
 import { forEditing } from "./home";
-const planPlace = document.getElementById('tasks')
+const planPlace = document.getElementById('planHistory')
+const planShowCase = document.getElementById('planDiv')
 
-const dynamicPage = document.getElementById('dynamicPage')
+
 
 export function createPlanningCard(plans) {
   planPlace.innerHTML = ''
@@ -44,13 +45,16 @@ export function createPlanningCard(plans) {
   const midCard = document.createElement("div");
   midCard.classList.add("midCard");
 
-  const goal = document.createElement("p");
+  const goal = document.createElement("div");
   goal.id = "goal";
 
   const because = document.createElement("span");
   because.textContent = "Because:  "+plan.why;
+  const location = document.createElement('span')
+  location.textContent = "Location:" + plan.where
 
   goal.appendChild(because);
+  goal.appendChild(location)
   midCard.appendChild(goal);
 
   /* ---------- Body ---------- */
@@ -86,6 +90,7 @@ const planButtons = document.createElement('div')
   /* ---------- Assemble ---------- */
   planningCard.append(planHeader, midCard, cardBody,planButtons);
   planPlace.append(planningCard)
+  planShowCase.append(planPlace)
   })
 }
 

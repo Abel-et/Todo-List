@@ -9,7 +9,18 @@
   max-width: 75%;
   margin-bottom: 20px;
 }
+.task-card1{
 
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 12px;
+  margin: auto auto;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  width: 75%;
+  margin-bottom: 20px
+}
 .task-header {
   display: flex;
   justify-content: space-between;
@@ -36,8 +47,8 @@
 
 .subtasks {
   margin-top: 10px;
-  padding-left: 20px;
-
+  padding: 20px;
+  overflow-wrap: break-word; 
   background-color: aqua;
   display: none;
 }

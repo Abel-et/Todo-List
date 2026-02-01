@@ -79,6 +79,7 @@
   border-radius: 4px;
   padding: 5px;
   padding-right: 40px;
+  
 }
 .rightHeader .planDeadline{
   /* background-color: #2563eb; */
@@ -87,10 +88,14 @@
 
 .midCard{
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: break-word; 
 }
 .cardBody{
   min-height: 100px;
   background-color: #f7f5e4;
+  overflow-wrap: break-word; 
   margin-top: 20px;
   text-indent: 15px;
   font-size: 20px;
