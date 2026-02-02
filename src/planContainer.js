@@ -1,6 +1,4 @@
 import { getPlan,setPlan } from "./planing";
-import { creatingForm } from "./editplan";
-import { createPlanPage } from "./createPlan";
 import { forEditing } from "./home";
 const planPlace = document.getElementById('planHistory')
 const planShowCase = document.getElementById('planDiv')
@@ -49,9 +47,11 @@ export function createPlanningCard(plans) {
   goal.id = "goal";
 
   const because = document.createElement("span");
+  because.classList.add("because") 
   because.textContent = "Because:  "+plan.why;
   const location = document.createElement('span')
-  location.textContent = "Location:" + plan.where
+  location.textContent = "Location:   " + plan.where
+  location.className = "location"
 
   goal.appendChild(because);
   goal.appendChild(location)
